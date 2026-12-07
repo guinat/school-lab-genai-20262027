@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Données CelebA à installer localement
+/data/celeba/
